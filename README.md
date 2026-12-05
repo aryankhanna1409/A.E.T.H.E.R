@@ -124,7 +124,14 @@ Most assistants are a black box. AETHER records everything it does and lets you 
 * **User and Admin modes.** User mode shows only what you use day to day: Chat, Today, Grind 75, Memory, Map and Goals. Admin mode (`Ctrl Shift D`, or the chip next to the title) adds the thinking panel, turn traces, Knowledge, Lab, Self, Activity and raw model, security and tool settings.
 * **Updates always show.** The page stamps its scripts with the code version, and static files are always revalidated, so a browser cache can't hide a new release.
 
-## New in Mark XXIX
+## Earlier releases
+
+Everything from Mark XXIX, Mark XXVIII and 1.0 is still in AETHER. The notes are folded here so the page leads with what's new.
+
+<details>
+<summary><b>Release notes for Mark XXIX and earlier</b></summary>
+
+### New in Mark XXIX
 
 Rebuilt around one idea: an assistant feels real because of how fast and how present he is, not raw IQ.
 
@@ -151,14 +158,14 @@ Rebuilt around one idea: an assistant feels real because of how fast and how pre
 * Partial transcripts use the CPU Whisper models; streaming GPU ASR (Parakeet) would need VRAM the LLM is using.
 * The fast talker plus the 7B means fewer 7B layers on the GPU. Start with the 7B at about 14 layers and run `scripts\tune_gpu.py`.
 
-## New in Mark XXVIII
+### New in Mark XXVIII
 
 * **A boot sequence.** Opening the app runs a short systems check (neural core, symbolic engine, memory, search, uplink, voice) with each one coming online. Once per session; click or press any key to skip.
 * **"Status report."** Also "systems check" or "run diagnostics". Every part of AETHER in one go (brain, memory and encryption, facts and rules, the learned router, what's waiting for your OK, which nudges he's holding back, privacy, battery and RAM), plus how you're doing today.
 * **"What did we talk about yesterday?"** Recall by date: yesterday, last night, this morning, on Tuesday, last week, 3 days ago, on 24 November. Add a topic ("what did I say about the internship last week?") to search only that window. Code reads the dates and builds the answer from your chats and memories, so it's instant and never invents anything.
 * **"How did my week go?"** Your week in numbers: hours at the keyboard and your longest day, 75 Hard days completed, workouts, weight change and whether it's heading toward your target, plan progress, and what next week is about. On Sunday evening he offers it himself (`[proactive] weekly_review`), and it's a learned nudge, so it fades if you never open it.
 
-## New in 1.0 ("AETHER Final")
+### New in 1.0 ("AETHER Final")
 
 One name everywhere: he's **AETHER**, and the little orb on your desktop is **Nova**. Call either name.
 
@@ -173,7 +180,7 @@ One name everywhere: he's **AETHER**, and the little orb on your desktop is **No
 * **Memory at disk scale.** Search is now a real BM25 index over encrypted term hashes plus an in-memory vector index, so a whole drive of documents indexes in minutes and searches in milliseconds.
 * **A new look.** Deeper colours, a slow aurora behind everything, glass cards.
 
-## Closer to a real assistant
+### Closer to a real assistant
 
 * **It talks while it thinks.** Voice replies start at the first finished sentence instead of after the whole answer, both in the always-listening voice loop and in the HUD. If the fact checker changes what was said, it stops and says the corrected version. Spoken replies are asked to be short and plain.
 * **Routines.** Name a set of steps once ("focus mode": open Spotify, set a stretch reminder) and saying the name runs them instantly, without the model. Every step still goes through the policy engine, asks when it should, and is audited. Make them on the Today page.
@@ -209,6 +216,7 @@ One name everywhere: he's **AETHER**, and the little orb on your desktop is **No
 | --- | --- |
 | ![HUD briefing](docs/screenshots/hud-briefing.png) | ![Briefing card](docs/screenshots/briefing.png) |
 
+</details>
 
 <img src="docs/brand/divider.svg" width="100%" alt="">
 
